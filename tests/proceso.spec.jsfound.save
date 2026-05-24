@@ -1,0 +1,4 @@
+(base) Calixto@MacBook-Pro automatizacion-invesfleet % npx playwright 
+install mkdir -p tests (base) Calixto@MacBook-Pro 
+automatizacion-invesfleet % mkdir -p tests (base) Calixto@MacBook-Pro 
+automatizacion-invesfleet % nano tests/proceso.spec.js
